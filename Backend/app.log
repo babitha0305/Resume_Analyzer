@@ -1,0 +1,181 @@
+2025-06-29 11:59:31,765 - ERROR - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-06-29 12:04:23,195 - ERROR - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-06-29 14:57:51,396 - ERROR - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-06-29 16:42:51,802 - ERROR - AI request failed : Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-29 16:48:14,377 - ERROR - AI request failed : Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-29 16:53:29,879 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-29 16:53:46,720 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 15:47:05,298 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 15:49:28,398 - ERROR - Error with file : 400: PDF extraction error: Cannot open empty file: filename='uploads\\3c7cfc3f-9110-4007-8770-40e0bd5305a9_'.
+2025-06-30 15:49:28,400 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 15:49:35,826 - ERROR - Error with file : 400: PDF extraction error: Cannot open empty file: filename='uploads\\fb9bb695-942e-4d1c-90be-2a879bfb9b94_'.
+2025-06-30 15:49:35,827 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 15:50:18,443 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 15:50:26,894 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 15:55:22,596 - INFO - Validating file: RESUME_MBABITHA_compressed.pdf, Content-Type: application/pdf
+2025-06-30 15:55:22,596 - INFO - File size for RESUME_MBABITHA_compressed.pdf: 26383 bytes
+2025-06-30 15:55:22,640 - INFO - Validating file: , Content-Type: None
+2025-06-30 15:56:06,751 - INFO - Validating file: RESUME_MBABITHA_compressed.pdf, Content-Type: application/pdf
+2025-06-30 15:56:06,752 - INFO - File size for RESUME_MBABITHA_compressed.pdf: 26383 bytes
+2025-06-30 15:56:06,806 - INFO - Validating file: , Content-Type: None
+2025-06-30 16:00:16,512 - INFO - Validating file: RESUME_MBABITHA_compressed.pdf, Content-Type: application/pdf
+2025-06-30 16:00:16,512 - INFO - File size for RESUME_MBABITHA_compressed.pdf: 26383 bytes
+2025-06-30 16:00:16,536 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 16:00:16,536 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 16:00:16,571 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 16:06:08,123 - INFO - Validating file: RESUME_MBABITHA_compressed.pdf, Content-Type: application/pdf
+2025-06-30 16:06:08,124 - INFO - File size for RESUME_MBABITHA_compressed.pdf: 26383 bytes
+2025-06-30 16:06:08,177 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 16:06:08,177 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 16:06:08,219 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 16:09:08,164 - INFO - Validating file: RESUME_MBABITHA_compressed.pdf, Content-Type: application/pdf
+2025-06-30 16:09:08,165 - INFO - File size for RESUME_MBABITHA_compressed.pdf: 26383 bytes
+2025-06-30 16:09:08,218 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 16:09:08,219 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 16:09:08,268 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 16:14:46,551 - INFO - Validating file: RESUME_MBABITHA_compressed.pdf, Content-Type: application/pdf
+2025-06-30 16:14:46,551 - INFO - File size for RESUME_MBABITHA_compressed.pdf: 26383 bytes
+2025-06-30 16:14:46,598 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 16:14:46,598 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 16:14:46,645 - ERROR - AI request failed: Invalid URL 'None': No scheme supplied. Perhaps you meant https://None?
+2025-06-30 19:05:26,792 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:05:26,793 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:05:47,036 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:05:47,036 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:05:47,057 - INFO - Validating file: , Content-Type: None
+2025-06-30 19:06:01,777 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:06:01,777 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:06:01,798 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:06:01,798 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:07:13,356 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:07:13,356 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:07:13,375 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:07:13,375 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:07:24,534 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:07:24,534 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:07:24,551 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:07:24,551 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:07:35,600 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:07:35,600 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:07:35,617 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:07:35,617 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:16:54,406 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:16:54,407 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:16:54,430 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:16:54,431 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:17:03,533 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:17:03,533 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:17:03,552 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:17:03,552 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:20:26,945 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:20:26,945 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:20:26,977 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:20:26,978 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:23:50,529 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:23:50,530 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:23:50,555 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:23:50,555 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:54:13,172 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:54:13,172 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:54:13,196 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:54:13,196 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:57:52,502 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:57:52,502 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:57:52,526 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:57:52,526 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:58:01,090 - INFO - Validating file: RESUME_MBABITHA.pdf, Content-Type: application/pdf
+2025-06-30 19:58:01,091 - INFO - File size for RESUME_MBABITHA.pdf: 78717 bytes
+2025-06-30 19:58:01,117 - INFO - Validating file: Babitha_RESUME.pdf, Content-Type: application/pdf
+2025-06-30 19:58:01,117 - INFO - File size for Babitha_RESUME.pdf: 79331 bytes
+2025-06-30 19:58:34,938 - ERROR - AI request failed: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions
+2025-06-30 20:00:44,708 - ERROR - AI request failed: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions
+2025-06-30 20:01:58,426 - ERROR - AI request failed: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions
+2025-06-30 20:02:54,788 - ERROR - AI request failed: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions
+2025-06-30 20:04:39,698 - ERROR - AI request failed: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions
+2025-06-30 20:11:25,392 - ERROR - AI request failed: 400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions
+2025-06-30 20:14:20,199 - ERROR - AI request failed: 400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions
+2025-06-30 20:15:58,348 - INFO - AI Raw Response: 400 {"error":{"message":"The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.","type":"invalid_request_error","code":"model_decommissioned"}}
+
+2025-06-30 20:18:27,534 - INFO - AI Raw Response: 200 {"id":"chatcmpl-87a73676-0342-473f-9f79-4722d8337057","object":"chat.completion","created":1751294905,"model":"llama3-70b-8192","choices":[{"index":0,"message":{"role":"assistant","content":"{\n  \"job_summary\": \"The job description is not provided, therefore, I will focus on the overall quality of the resumes.\",\n  \"top_candidates\": [\"RESUME_MBABITHA.pdf\", \"Babitha_RESUME.pdf\"],\n  \"candidates\": [\n    {\n      \"filename\": \"RESUME_MBABITHA.pdf\",\n      \"strengths\": \"Strong technical skills, multiple projects, and experience as a developer and Gen AI intern.\",\n      \"weaknesses\": \"No notable weaknesses.\",\n      \"overall_score\": 9.0,\n      \"recommendation\": \"Highly recommended\",\n      \"comments\": \"The candidate has a strong background in electronics and communication engineering, with multiple projects and experience as a developer and Gen AI intern.\"\n    },\n    {\n      \"filename\": \"Babitha_RESUME.pdf\",\n      \"strengths\": \"Strong technical skills, multiple projects, and experience as a developer and Gen AI intern.\",\n      \"weaknesses\": \"No notable weaknesses.\",\n      \"overall_score\": 9.0,\n      \"recommendation\": \"Highly recommended\",\n      \"comments\": \"The candidate has a strong background in electronics and communication engineering, with multiple projects and experience as a developer and Gen AI intern.\"\n    }\n  ]\n}"},"logprobs":null,"finish_reason":"stop"}],"usage":{"queue_time":0.054761493999999994,"prompt_tokens":2092,"prompt_time":0.075603218,"completion_tokens":261,"completion_time":0.745714286,"total_tokens":2353,"total_time":0.821317504},"usage_breakdown":null,"system_fingerprint":"fp_dd4ae1c591","x_groq":{"id":"req_01jz0mz3jke08tzs2w9za9qxvj"}}
+
+2025-06-30 20:18:27,535 - INFO - Received AI response: {
+  "job_summary": "The job description is not provided, therefore, I will focus on the overall quality of the resumes.",
+  "top_candidates": ["RESUME_MBABITHA.pdf", "Babitha_RESUME.pdf"],
+  "candidates": [
+    {
+      "filename": "RESUME_MBABITHA.pdf",
+      "strengths": "Strong technical skills, multiple projects, and experience as a developer and Gen AI intern.",
+      "weaknesses": "No notable weaknesses.",
+      "overall_score": 9.0,
+      "recommendation": "Highly recommended",
+      "comm...
+2025-06-30 20:18:27,536 - INFO - Structured response: {'job_summary': 'The job description is not provided, therefore, I will focus on the overall quality of the resumes.', 'top_candidates': ['RESUME_MBABITHA.pdf', 'Babitha_RESUME.pdf'], 'candidates': [{'filename': 'RESUME_MBABITHA.pdf', 'strengths': 'Strong technical skills, multiple projects, and experience as a developer and Gen AI intern.', 'weaknesses': 'No notable weaknesses.', 'overall_score': 9.0, 'recommendation': 'Highly recommended', 'comments': 'The candidate has a strong background in electronics and communication engineering, with multiple projects and experience as a developer and Gen AI intern.'}, {'filename': 'Babitha_RESUME.pdf', 'strengths': 'Strong technical skills, multiple projects, and experience as a developer and Gen AI intern.', 'weaknesses': 'No notable weaknesses.', 'overall_score': 9.0, 'recommendation': 'Highly recommended', 'comments': 'The candidate has a strong background in electronics and communication engineering, with multiple projects and experience as a developer and Gen AI intern.'}]}
+2025-06-30 20:20:09,588 - INFO - AI Raw Response: 200 {"id":"chatcmpl-56366c32-3ae8-4250-a81b-ff41b05aac47","object":"chat.completion","created":1751295008,"model":"llama3-70b-8192","choices":[{"index":0,"message":{"role":"assistant","content":"{\n  \"job_summary\": \"Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation.\",\n  \"top_candidates\": [\"RESUME_MBABITHA_compressed.pdf\"],\n  \"candidates\": [\n    {\n      \"filename\": \"RESUME_MBABITHA_compressed.pdf\",\n      \"strengths\": \"Strong technical skills in full-stack development, AI, and cloud platforms (AWS). Relevant project experience and certifications in full-stack development and data science.\",\n      \"weaknesses\": \"Limited work experience, mainly internships and student projects.\",\n      \"overall_score\": 8.2,\n      \"recommendation\": \"Highly recommended\",\n      \"comments\": \"Strong candidate with a solid foundation in full-stack development and AI. Relevant project experience and certifications are a plus.\"\n    }\n  ]\n}"},"logprobs":null,"finish_reason":"stop"}],"usage":{"queue_time":0.059272658,"prompt_tokens":1148,"prompt_time":0.037224927,"completion_tokens":171,"completion_time":0.488571429,"total_tokens":1319,"total_time":0.525796356},"usage_breakdown":null,"system_fingerprint":"fp_dd4ae1c591","x_groq":{"id":"req_01jz0n27e0e1ctbgtzasvmxzpa"}}
+
+2025-06-30 20:20:09,589 - INFO - Received AI response: {
+  "job_summary": "Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation.",
+  "top_candidates": ["RESUME_MBABITHA_compressed.pdf"],
+  "candidates": [
+    {
+      "filename": "RESUME_MBABITHA_compressed.pdf",
+      "strengths": "Strong technical skills in full-stack development, AI, and cloud platforms (AWS). Relevant project experience and certifications in full-stack development and data science.",
+      "weaknesses": "Limite...
+2025-06-30 20:20:09,589 - INFO - Structured response: {'job_summary': 'Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation.', 'top_candidates': ['RESUME_MBABITHA_compressed.pdf'], 'candidates': [{'filename': 'RESUME_MBABITHA_compressed.pdf', 'strengths': 'Strong technical skills in full-stack development, AI, and cloud platforms (AWS). Relevant project experience and certifications in full-stack development and data science.', 'weaknesses': 'Limited work experience, mainly internships and student projects.', 'overall_score': 8.2, 'recommendation': 'Highly recommended', 'comments': 'Strong candidate with a solid foundation in full-stack development and AI. Relevant project experience and certifications are a plus.'}]}
+2025-06-30 20:20:35,024 - INFO - AI Raw Response: 200 {"id":"chatcmpl-0a9f7919-c205-4463-a4c2-1664fff3085c","object":"chat.completion","created":1751295033,"model":"llama3-70b-8192","choices":[{"index":0,"message":{"role":"assistant","content":"{\n  \"job_summary\": \"Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation.\",\n  \"top_candidates\": [\"RESUME_MBABITHA_compressed.pdf\", \"Resume.pdf\"],\n  \"candidates\": [\n    {\n      \"filename\": \"RESUME_MBABITHA_compressed.pdf\",\n      \"strengths\": \"Strong experience in full-stack development, proficiency in React.js, Redux, and AWS, and demonstrated ability to work on projects that integrate with third-party APIs.\",\n      \"weaknesses\": \"Limited experience in cloud-based infrastructure and microservices.\",\n      \"overall_score\": 8.7,\n      \"recommendation\": \"Highly recommended\"\n    },\n    {\n      \"filename\": \"Resume.pdf\",\n      \"strengths\": \"Proficient in full-stack development, experience in working with React.js, Redux, and FastAPI, and demonstrated ability to work on projects that integrate with third-party APIs.\",\n      \"weaknesses\": \"Limited experience in cloud-based infrastructure and microservices.\",\n      \"overall_score\": 8.5,\n      \"recommendation\": \"Recommended\"\n    }\n  ]\n}"},"logprobs":null,"finish_reason":"stop"}],"usage":{"queue_time":0.06466702399999999,"prompt_tokens":2064,"prompt_time":0.082514635,"completion_tokens":236,"completion_time":0.674285714,"total_tokens":2300,"total_time":0.756800349},"usage_breakdown":null,"system_fingerprint":"fp_dd4ae1c591","x_groq":{"id":"req_01jz0n306ffjy8ep8sf8s2mdvv"}}
+
+2025-06-30 20:20:35,025 - INFO - Received AI response: {
+  "job_summary": "Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation.",
+  "top_candidates": ["RESUME_MBABITHA_compressed.pdf", "Resume.pdf"],
+  "candidates": [
+    {
+      "filename": "RESUME_MBABITHA_compressed.pdf",
+      "strengths": "Strong experience in full-stack development, proficiency in React.js, Redux, and AWS, and demonstrated ability to work on projects that integrate with third-party APIs.",
+      "weaknesses...
+2025-06-30 20:20:35,025 - INFO - Structured response: {'job_summary': 'Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation.', 'top_candidates': ['RESUME_MBABITHA_compressed.pdf', 'Resume.pdf'], 'candidates': [{'filename': 'RESUME_MBABITHA_compressed.pdf', 'strengths': 'Strong experience in full-stack development, proficiency in React.js, Redux, and AWS, and demonstrated ability to work on projects that integrate with third-party APIs.', 'weaknesses': 'Limited experience in cloud-based infrastructure and microservices.', 'overall_score': 8.7, 'recommendation': 'Highly recommended'}, {'filename': 'Resume.pdf', 'strengths': 'Proficient in full-stack development, experience in working with React.js, Redux, and FastAPI, and demonstrated ability to work on projects that integrate with third-party APIs.', 'weaknesses': 'Limited experience in cloud-based infrastructure and microservices.', 'overall_score': 8.5, 'recommendation': 'Recommended'}]}
+2025-06-30 20:35:23,352 - INFO - AI Raw Response: 200 {"id":"chatcmpl-f80bcabd-5cbd-465d-94f8-576c28519ee5","object":"chat.completion","created":1751295921,"model":"llama3-70b-8192","choices":[{"index":0,"message":{"role":"assistant","content":"{\n  \"job_summary\": \"Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation\",\n  \"top_candidates\": [\"RESUME_MBABITHA.pdf\", \"Babitha_RESUME.pdf\"],\n  \"candidates\": [\n    {\n      \"filename\": \"RESUME_MBABITHA.pdf\",\n      \"strengths\": \"Strong skills in full-stack development, proficiency in React.js, Redux, and AWS, experience in building AI-powered tools and projects\",\n      \"weaknesses\": \"Limited experience in cloud-based infrastructure across GCP, AWS, and Azure\",\n      \"overall_score\": 8.5,\n      \"recommendation\": \"Highly recommended\",\n      \"comments\": \"Strong candidate with diverse skills and experience in full-stack development and AI-powered tools\"\n    },\n    {\n      \"filename\": \"Babitha_RESUME.pdf\",\n      \"strengths\": \"Strong skills in full-stack development, proficiency in React.js, Redux, and AWS, experience in building AI-powered tools and projects\",\n      \"weaknesses\": \"Limited experience in cloud-based infrastructure across GCP, AWS, and Azure\",\n      \"overall_score\": 8.5,\n      \"recommendation\": \"Highly recommended\",\n      \"comments\": \"Strong candidate with diverse skills and experience in full-stack development and AI-powered tools\"\n    }\n  ]\n}"},"logprobs":null,"finish_reason":"stop"}],"usage":{"queue_time":0.055492476,"prompt_tokens":2150,"prompt_time":0.085543104,"completion_tokens":283,"completion_time":0.808571429,"total_tokens":2433,"total_time":0.894114533},"usage_breakdown":null,"system_fingerprint":"fp_dd4ae1c591","x_groq":{"id":"req_01jz0ny37jfbrrsrcmw7zj7ewg"}}
+
+2025-06-30 20:35:23,353 - INFO - Received AI response: {
+  "job_summary": "Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation",
+  "top_candidates": ["RESUME_MBABITHA.pdf", "Babitha_RESUME.pdf"],
+  "candidates": [
+    {
+      "filename": "RESUME_MBABITHA.pdf",
+      "strengths": "Strong skills in full-stack development, proficiency in React.js, Redux, and AWS, experience in building AI-powered tools and projects",
+      "weaknesses": "Limited experience in cloud-based infrastruct...
+2025-06-30 20:35:23,353 - INFO - Structured response: {'job_summary': 'Design, build, and maintain full-stack internal tooling and platforms that improve engineering productivity and automation', 'top_candidates': ['RESUME_MBABITHA.pdf', 'Babitha_RESUME.pdf'], 'candidates': [{'filename': 'RESUME_MBABITHA.pdf', 'strengths': 'Strong skills in full-stack development, proficiency in React.js, Redux, and AWS, experience in building AI-powered tools and projects', 'weaknesses': 'Limited experience in cloud-based infrastructure across GCP, AWS, and Azure', 'overall_score': 8.5, 'recommendation': 'Highly recommended', 'comments': 'Strong candidate with diverse skills and experience in full-stack development and AI-powered tools'}, {'filename': 'Babitha_RESUME.pdf', 'strengths': 'Strong skills in full-stack development, proficiency in React.js, Redux, and AWS, experience in building AI-powered tools and projects', 'weaknesses': 'Limited experience in cloud-based infrastructure across GCP, AWS, and Azure', 'overall_score': 8.5, 'recommendation': 'Highly recommended', 'comments': 'Strong candidate with diverse skills and experience in full-stack development and AI-powered tools'}]}
+2025-07-03 15:02:45,577 - INFO - AI Raw Response: 200 {"id":"chatcmpl-2e0c2087-fd04-427e-b1e2-8506f816374f","object":"chat.completion","created":1751535164,"model":"llama3-70b-8192","choices":[{"index":0,"message":{"role":"assistant","content":"{\n  \"job_summary\": \"Full-stack web application developer with expertise in JavaScript, React, Node.js, and REST/GraphQL APIs.\",\n  \"top_candidates\": [\"Resume (1).pdf\"],\n  \"candidates\": [\n    {\n      \"filename\": \"Resume (1).pdf\",\n      \"strengths\": \"Strong skills in React, Redux, and JavaScript. Experience with full-stack development and AI tools.\",\n      \"weaknesses\": \"Limited experience in Node.js and backend development. Lack of exposure to Docker and CI/CD tools.\",\n      \"overall_score\": 7.8,\n      \"recommendation\": \"Recommended\",\n      \"comments\": \"The candidate shows potential in full-stack development, but needs to improve backend skills and experience with Docker and CI/CD tools.\"\n    }\n  ]\n}"},"logprobs":null,"finish_reason":"stop"}],"usage":{"queue_time":0.057350125,"prompt_tokens":1264,"prompt_time":0.048248865,"completion_tokens":164,"completion_time":0.468571429,"total_tokens":1428,"total_time":0.516820294},"usage_breakdown":null,"system_fingerprint":"fp_dd4ae1c591","x_groq":{"id":"req_01jz7t374jf6t9dqxfhge9ffaz"}}
+
+2025-07-03 15:02:45,580 - INFO - Received AI response: {
+  "job_summary": "Full-stack web application developer with expertise in JavaScript, React, Node.js, and REST/GraphQL APIs.",
+  "top_candidates": ["Resume (1).pdf"],
+  "candidates": [
+    {
+      "filename": "Resume (1).pdf",
+      "strengths": "Strong skills in React, Redux, and JavaScript. Experience with full-stack development and AI tools.",
+      "weaknesses": "Limited experience in Node.js and backend development. Lack of exposure to Docker and CI/CD tools.",
+      "overall_score": 7.8,
+...
+2025-07-03 15:02:45,581 - INFO - Structured response: {'job_summary': 'Full-stack web application developer with expertise in JavaScript, React, Node.js, and REST/GraphQL APIs.', 'top_candidates': ['Resume (1).pdf'], 'candidates': [{'filename': 'Resume (1).pdf', 'strengths': 'Strong skills in React, Redux, and JavaScript. Experience with full-stack development and AI tools.', 'weaknesses': 'Limited experience in Node.js and backend development. Lack of exposure to Docker and CI/CD tools.', 'overall_score': 7.8, 'recommendation': 'Recommended', 'comments': 'The candidate shows potential in full-stack development, but needs to improve backend skills and experience with Docker and CI/CD tools.'}]}
+2025-07-03 15:03:47,491 - INFO - AI Raw Response: 200 {"id":"chatcmpl-2540af5e-193a-41c0-99dc-6177f5246a5b","object":"chat.completion","created":1751535226,"model":"llama3-70b-8192","choices":[{"index":0,"message":{"role":"assistant","content":"{\n  \"job_summary\": \"Full-stack web application development with React, Node.js, and strong backend skills\",\n  \"top_candidates\": [\"Babitha_RESUME.pdf\"],\n  \"candidates\": [\n    {\n      \"filename\": \"Babitha_RESUME.pdf\",\n      \"strengths\": \"Strong hands-on experience with React, Redux, and Node.js. Proficient in designing REST APIs and integrating with backend services. Familiarity with Docker, CI/CD tools, and cloud deployments.\",\n      \"weaknesses\": \"Lack of explicit experience with GraphQL, NoSQL stores, and advanced state management patterns.\",\n      \"overall_score\": 8.2,\n      \"recommendation\": \"Highly recommended\",\n      \"comments\": \"The candidate has demonstrated a strong foundation in full-stack development and relevant technologies. However, they may require additional training on GraphQL and advanced state management patterns.\"\n    }\n  ]\n}"},"logprobs":null,"finish_reason":"stop"}],"usage":{"queue_time":0.05462507899999999,"prompt_tokens":1349,"prompt_time":0.051010131,"completion_tokens":189,"completion_time":0.54,"total_tokens":1538,"total_time":0.591010131},"usage_breakdown":null,"system_fingerprint":"fp_dd4ae1c591","x_groq":{"id":"req_01jz7t53hjf7gsvxrqtffjdqgj"}}
+
+2025-07-03 15:03:47,491 - INFO - Received AI response: {
+  "job_summary": "Full-stack web application development with React, Node.js, and strong backend skills",
+  "top_candidates": ["Babitha_RESUME.pdf"],
+  "candidates": [
+    {
+      "filename": "Babitha_RESUME.pdf",
+      "strengths": "Strong hands-on experience with React, Redux, and Node.js. Proficient in designing REST APIs and integrating with backend services. Familiarity with Docker, CI/CD tools, and cloud deployments.",
+      "weaknesses": "Lack of explicit experience with GraphQL, NoSQL ...
+2025-07-03 15:03:47,492 - INFO - Structured response: {'job_summary': 'Full-stack web application development with React, Node.js, and strong backend skills', 'top_candidates': ['Babitha_RESUME.pdf'], 'candidates': [{'filename': 'Babitha_RESUME.pdf', 'strengths': 'Strong hands-on experience with React, Redux, and Node.js. Proficient in designing REST APIs and integrating with backend services. Familiarity with Docker, CI/CD tools, and cloud deployments.', 'weaknesses': 'Lack of explicit experience with GraphQL, NoSQL stores, and advanced state management patterns.', 'overall_score': 8.2, 'recommendation': 'Highly recommended', 'comments': 'The candidate has demonstrated a strong foundation in full-stack development and relevant technologies. However, they may require additional training on GraphQL and advanced state management patterns.'}]}
